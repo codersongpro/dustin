@@ -45,6 +45,15 @@ const CATEGORY_BY_NAME: Record<string, string> = {
   모두AI: "학습 도구",
   ClassZoom: "수업 도구",
   "안전 탐험대 방탈출": "교육 게임",
+  "송프로 스킬": "AI 스킬",
+  "처음 만나는 Git과 GitHub": "학습 도구",
+  교원길: "학교 업무",
+  "Mystic Destiny": "생활 도구",
+  "충북이음 AI": "생활 도구",
+  "AI몬 트레이너": "연수",
+  "EduRecord AI": "업무 자동화",
+  스도큐: "업무 자동화",
+  레디백: "수업 도구",
 };
 const DEFAULT_CATEGORY = "웹 앱";
 
