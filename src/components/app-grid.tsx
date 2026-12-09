@@ -37,6 +37,14 @@ const CATEGORY_BY_NAME: Record<string, string> = {
   신통픽: "업무 자동화",
   "핫딜 레이더": "생활 도구",
   "AI 토론 배틀": "학습 도구",
+  "초보의 웹앱 교실": "학습 도구",
+  "구글 인증 교육자 Level 1 부트캠프": "연수",
+  "구글 인증 교육자 Level 2 부트캠프": "연수",
+  "JIAN'S UNIVERSE": "포트폴리오",
+  "Bubble Semble": "교육 게임",
+  모두AI: "학습 도구",
+  ClassZoom: "수업 도구",
+  "안전 탐험대 방탈출": "교육 게임",
 };
 const DEFAULT_CATEGORY = "웹 앱";
 

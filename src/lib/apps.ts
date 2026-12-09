@@ -118,7 +118,42 @@ const CURATED_METADATA: Record<
     description: "해외 쇼핑몰 세일 상품을 실시간으로 스캔해 원가와 관세까지 계산해주는 가족용 해외 소싱 도우미",
     homepage: "https://ziggu.vercel.app",
   },
+  chobo: {
+    name: "초보의 웹앱 교실",
+    description: "Git부터 배포·데이터베이스·로그인까지 비개발자가 직접 웹앱을 만들어 보는 실습형 교실",
+  },
+  gcelv1: {
+    name: "구글 인증 교육자 Level 1 부트캠프",
+    description: "시나리오 실습과 문제 풀이로 구글 인증 교육자 Level 1 시험을 준비하는 연수용 코스웨어 (연수 참여자 전용)",
+  },
+  gcelv2: {
+    name: "구글 인증 교육자 Level 2 부트캠프",
+    description: "객관식·실습 시험에 맞춘 시나리오 실습으로 구글 인증 교육자 Level 2를 준비하는 연수용 코스웨어 (연수 참여자 전용)",
+  },
+  jian: {
+    name: "JIAN'S UNIVERSE",
+    description: "글·그림·과학·음악·발레까지 아이의 생각과 작품을 모은 작은 디지털 전시관",
+  },
+  mathgame: {
+    name: "Bubble Semble",
+    description: "최대 10명이 같은 맵에서 버블을 모으며 함께 수학 스테이지를 돌파하는 협동 아케이드 게임",
+  },
+  modooai: {
+    name: "모두AI",
+    description: "어린이부터 어르신까지 수업 코드로 함께하거나 혼자 단계별로 AI 활용을 배우는 입문 코스웨어",
+  },
+  mouse: {
+    name: "ClassZoom",
+    description: "화면 캡처·라이브 줌·마우스 하이라이트·드로잉·녹화를 위젯 하나로 쓰는 전자칠판 수업용 무료 프로그램",
+  },
+  safe: {
+    name: "안전 탐험대 방탈출",
+    description: "현장체험학습·수학여행 전에 안전 수칙을 방탈출 게임으로 익히는 초등 안전교육 앱",
+  },
 };
+
+// 이 목록 페이지 자체처럼 앱 카드로 보여줄 필요가 없는 저장소.
+const HIDDEN_REPOSITORIES = new Set(["dustin"]);
 
 // GitHub 저장소 없이 외부 플랫폼(Google AI Studio 등)에 배포된 앱.
 // GitHub 목록과 합쳐 최근 업데이트 순으로 정렬해 보여준다.
@@ -163,6 +198,7 @@ export function normalizeApps(repositories: GithubRepository[]): AppSummary[] {
         !repository.private &&
         !repository.archived &&
         !repository.fork &&
+        !HIDDEN_REPOSITORIES.has(repository.name) &&
         isPublicWebUrl(repository.homepage),
     )
     .map((repository) => {
